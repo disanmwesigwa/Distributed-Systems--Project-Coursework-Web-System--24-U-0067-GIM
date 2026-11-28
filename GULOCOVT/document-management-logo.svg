@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Local Government Document Management System</title>
+  <desc id="logo-description">An original civic records emblem combining an official building with a document and verified record mark.</desc>
+  <rect x="4" y="4" width="172" height="112" rx="18" fill="#edf4f1"/>
+  <path d="M36 30h58l22 22v50H36z" fill="#fff" stroke="#173f3b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 30v23h22" fill="#dcebe6" stroke="#173f3b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m49 68 24-13 24 13" fill="none" stroke="#17645d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53 70h40M57 73v15m16-15v15m16-15v15M51 91h45" fill="none" stroke="#17645d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M51 99h46" fill="none" stroke="#173f3b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="127" cy="83" r="20" fill="#c8933f" stroke="#fff" stroke-width="4"/>
+  <path d="m117 83 7 7 14-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
